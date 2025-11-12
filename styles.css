@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.logoCocina {
+    width: 25%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 150px;
+    margin-left: 2%;
+}
+.logoCocina img {
+    width: 28%;
+    border-radius: 50%;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #011F26;
+}
+header {
+    margin: 0;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.cocinaHermosa{
+    height: 83.5vh;
+}
+
+.cocinaImg{
+    background: url(img/cocina.jpeg);
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.ver-mas{
+    padding: 10px 30px;
+    border: solid 2px white;
+    margin-top: 50px;    
+}
+
+.ver-mas a{
+    color: white;
+    text-decoration: none;
+}
+
+.ver-mas:hover{
+    transform: rotate3d(0, 1, 0, 360deg);
+    transition: 3s;
+}
+
+nav {
+    align-items: center;
+    display: flex;
+    width: 100%;
+}
+
+.separacion {
+    display: flex;
+    justify-content: space-around;
+    width: 75%;
+   
+}
+
+li {
+    list-style: none;
+    margin: 0;  
+}
+.link {
+    text-decoration: none;
+    color: white;  
+    text-transform: uppercase; 
+}
+
+    
+.link:hover {
+    border-bottom: white 2px solid;
+    padding-bottom: 8px;
+}
+
+.features {
+    display: flex;
+    align-items: center;
+    background-color: black;
+    border-radius: 1rem;
+    margin: 20px;
+    
+}
+.second {
+    width: 70%;
+    height: 500px;
+}
+.video {
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem;
+}
+.parrafoVideo {
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding: 0 10%;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: white;
+    color: black;
+    margin-top: 20px;
+}
+
+p {
+    margin: 0;
+    font-size: 14px;
+    color: white;
+}
+
+li .link {
+    height: 40px;
+}
+
+#titulo-pag{
+    color: white;
+}
+
